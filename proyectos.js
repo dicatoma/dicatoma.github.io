@@ -64,7 +64,8 @@ const VIDEOS = [
   { archivo: "vivelo-decoracion.mp4", portada: "reel-vivelo-decoracion.jpg", forma: "vertical", es: ["Vívelo Estudio de Diseño", "Entrevista con subtítulos y tomas de apoyo"], en: ["Vívelo Design Studio", "Interview with captions and supporting shots"] },
   { archivo: "bermellon-quindio.mp4", portada: "reel-bermellon-quindio.jpg", forma: "vertical", es: ["Bermellón Village", "Estilo de vida en el Quindío para un proyecto de vivienda"], en: ["Bermellón Village", "Lifestyle in Quindío for a housing project"] },
   { archivo: "doux-depilacion.mp4", portada: "reel-doux-depilacion.jpg", forma: "vertical", es: ["Doux", "Collage animado para una marca de depilación"], en: ["Doux", "Animated collage for a hair removal brand"] },
-  { archivo: "parasiempre-villas.mp4", portada: "reel-parasiempre-villas.jpg", forma: "vertical", es: ["Parasiempre Villas", "Recorrido con presentadora y tomas aéreas"], en: ["Parasiempre Villas", "Presenter-led tour with aerial shots"] }
+  { archivo: "parasiempre-villas.mp4", portada: "reel-parasiempre-villas.jpg", forma: "vertical", es: ["Parasiempre Villas", "Recorrido con presentadora y tomas aéreas"], en: ["Parasiempre Villas", "Presenter-led tour with aerial shots"] },
+  { archivo: "lowpoly-tornado.mp4", portada: "reel-lowpoly-tornado.jpg", forma: "vertical", es: ["Low poly en movimiento", "Proyecto personal: ilustración vectorial propia, animada con IA"], en: ["Low poly in motion", "Personal project: my own vector illustration, animated with AI"] }
 ];
 
 /* Trayectoria, de lo más reciente a lo más antiguo.

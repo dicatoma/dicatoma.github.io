@@ -121,7 +121,7 @@ h1 span { display: block }
 
 /* Videos */
 #videos { background: var(--petroleo) }
-#cine { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px 20px; align-items: start }
+#cine { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 28px 20px; align-items: start }
 #cine .marco { flex: none; background: var(--noche) }
 #cine .vertical .marco { aspect-ratio: 9 / 16 }
 #cine .cuadrado .marco { aspect-ratio: 1 }
